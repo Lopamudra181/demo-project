@@ -1,0 +1,80 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  background: var(--surface);
+  transition: background 0.15s;
+}
+
+.todo-item:hover {
+  background: var(--surface-hover);
+}
+
+.todo-item--completed .todo-text {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.todo-check {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  color: transparent;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.todo-item:hover .todo-check {
+  border-color: var(--accent);
+}
+
+.todo-item--completed .todo-check {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.todo-check-icon {
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.todo-delete {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  transition: color 0.2s, background 0.2s;
+}
+
+.todo-item:hover .todo-delete {
+  color: var(--danger);
+}
+
+.todo-delete:hover {
+  background: rgba(255, 92, 124, 0.15);
+  color: var(--danger);
+}
+
+.todo-delete:active {
+  transform: scale(0.95);
+}
